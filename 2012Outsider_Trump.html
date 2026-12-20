@@ -17289,11 +17289,13 @@ endingPicker = (out, totv, aa, quickstats) => {
     if (playerEV >= 270 && e.running_mate_last_name === "Rubio") 
             ctsAchievement("Viva Trump");    
     if (playerEV >= 270 && e.player_answers.some(a => a == 1321))
-            ctsAchievement("John McWhoCares");  		
+            ctsAchievement("John McWhoCares");
+    if (playerEV >= 270 && e.player_answers.some(a => a == 1565))
+            ctsAchievement("A New Republican");	
+    if (playerEV >= 270 && e.player_answers.some(a => a == 1323))
+            ctsAchievement("This Ain't Rigged");			
     if (playerEV >= 270 && e.player_answers.includes(391, 1508))
-            ctsAchievement("John McWhoCares");  					
-    if (stateWinners.get('MN') === candId)
-            ctsAchievement("Obamna Soda");	
+            ctsAchievement("HUSSEIN");  					
 			
     function swapEndingPlaylist(targetPlaylistIndex) {
     try {
