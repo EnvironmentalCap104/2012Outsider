@@ -16990,8 +16990,8 @@ campaignTrail_temp.cyoa = true;
 var primary = 0;
 var TrumpRunning = 0; // 0 means Trump is not running, 1 means Trump is running
 
-// State Variables for Achievements
-var MNwin = 0
+// Variables for Achievements
+var birther = 0
 
 
 ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length - 1]
@@ -17096,6 +17096,11 @@ cyoAdventure = function (a) {
 
 	if (ans === 21500 || ans === 21501 || ans === 21502 || ans === 21503) {
         TrumpRunning = 1;
+		}
+// For the HUSSEIN Achievement
+	if ([391, 1508, 101].includes(ans)) {
+		birther +=1;
+        console.log("Birther + 1\nBirther:", birther);
 		}
 
 // Lose the Primary in Q7
@@ -17294,7 +17299,7 @@ endingPicker = (out, totv, aa, quickstats) => {
             ctsAchievement("A New Republican");	
     if (playerEV >= 270 && e.player_answers.some(a => a == 1323))
             ctsAchievement("This Ain't Rigged");			
-    if (playerEV >= 270 && e.player_answers.includes(391, 1508))
+    if (playerEV >= 270 && (birther >= 2))
             ctsAchievement("HUSSEIN"); 				
 			
     function swapEndingPlaylist(targetPlaylistIndex) {
